@@ -1,7 +1,12 @@
 {
-  "name": "solaris-mission-control",
+  "name": "solaris",
   "version": "0.2.0",
   "private": true,
+  "description": "Mission control dashboard for NavIC satellite monitoring and space-weather awareness.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/axnav28/solaris.git"
+  },
   "scripts": {
     "dev": "next dev",
     "build": "next build",
