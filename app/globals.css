@@ -1311,10 +1311,17 @@ ul, ol { list-style: none; }
 }
 
 @media (max-width: 640px) {
+  .scene { background-attachment: scroll; }
+  .topbar { flex-wrap: wrap; justify-content: center; }
+  .topbar-left,
+  .topbar-right { width: 100%; justify-content: center; }
+  .topbar-right { gap: 10px; flex-wrap: wrap; }
+  .topbar-logo { justify-content: center; }
   .hero-title { font-size: 2.8rem; }
   .metrics-row { grid-template-columns: 1fr; }
   .detail-params { grid-template-columns: 1fr; }
   .sat-grid { grid-template-columns: 1fr; }
+  .ticker-event { padding-inline: 8px; }
 }
 
 /* ===== ACTIVE SOLAR REGIONS OVERLAYS ===== */
@@ -1573,4 +1580,3 @@ ul, ol { list-style: none; }
   0% { box-shadow: 0 0 10px rgba(239, 68, 68, 0.6); }
   100% { box-shadow: 0 0 25px rgba(239, 68, 68, 1); }
 }
-
