@@ -11,3 +11,6 @@ pnpm-debug.log*
 coverage
 dist
 out
+.vercel
+.turbo
+*.tsbuildinfo
