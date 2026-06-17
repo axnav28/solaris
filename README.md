@@ -18,6 +18,12 @@ SOLARIS is a Next.js mission control dashboard for NavIC satellite monitoring an
 - `npm run start` - run the production server
 - `npm run lint` - run Next.js linting
 
+## Local Setup
+
+1. Install dependencies with `npm install`
+2. Start the app with `npm run dev`
+3. Open `http://localhost:3000`
+
 ## Notes
 
 - Live NOAA and NASA endpoints are used for weather and solar imagery.
