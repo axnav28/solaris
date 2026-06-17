@@ -534,7 +534,7 @@ export default function Page() {
       });
       setSatStates(init);
     }
-  }, [orbit]);
+  }, [orbit, satStates]);
 
   // Tick simulation loop updates
   useEffect(() => {
