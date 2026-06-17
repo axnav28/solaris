@@ -22,3 +22,4 @@ SOLARIS is a Next.js mission control dashboard for NavIC satellite monitoring an
 
 - Live NOAA and NASA endpoints are used for weather and solar imagery.
 - The app is designed to run as a browser dashboard, not a native mobile app.
+- If you deploy this to Vercel, set the project root to this folder and let Next.js handle the build.
